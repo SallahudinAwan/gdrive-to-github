@@ -1,0 +1,6 @@
+.gdrive-to-github-work/
+.python-version
+__pycache__/
+env/
+*.pyc
+.DS_Store
